@@ -1,0 +1,15 @@
+C:\Users\daniel.cardozo\Downloads\tutorail csharp\CSharpTutorial\004-Operators\Operators\bin\Debug\net8.0\Operators.exe
+C:\Users\daniel.cardozo\Downloads\tutorail csharp\CSharpTutorial\004-Operators\Operators\bin\Debug\net8.0\Operators.deps.json
+C:\Users\daniel.cardozo\Downloads\tutorail csharp\CSharpTutorial\004-Operators\Operators\bin\Debug\net8.0\Operators.runtimeconfig.json
+C:\Users\daniel.cardozo\Downloads\tutorail csharp\CSharpTutorial\004-Operators\Operators\bin\Debug\net8.0\Operators.dll
+C:\Users\daniel.cardozo\Downloads\tutorail csharp\CSharpTutorial\004-Operators\Operators\bin\Debug\net8.0\Operators.pdb
+C:\Users\daniel.cardozo\Downloads\tutorail csharp\CSharpTutorial\004-Operators\Operators\obj\Debug\net8.0\Operators.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\daniel.cardozo\Downloads\tutorail csharp\CSharpTutorial\004-Operators\Operators\obj\Debug\net8.0\Operators.AssemblyInfoInputs.cache
+C:\Users\daniel.cardozo\Downloads\tutorail csharp\CSharpTutorial\004-Operators\Operators\obj\Debug\net8.0\Operators.AssemblyInfo.cs
+C:\Users\daniel.cardozo\Downloads\tutorail csharp\CSharpTutorial\004-Operators\Operators\obj\Debug\net8.0\Operators.csproj.CoreCompileInputs.cache
+C:\Users\daniel.cardozo\Downloads\tutorail csharp\CSharpTutorial\004-Operators\Operators\obj\Debug\net8.0\Operators.sourcelink.json
+C:\Users\daniel.cardozo\Downloads\tutorail csharp\CSharpTutorial\004-Operators\Operators\obj\Debug\net8.0\Operators.dll
+C:\Users\daniel.cardozo\Downloads\tutorail csharp\CSharpTutorial\004-Operators\Operators\obj\Debug\net8.0\refint\Operators.dll
+C:\Users\daniel.cardozo\Downloads\tutorail csharp\CSharpTutorial\004-Operators\Operators\obj\Debug\net8.0\Operators.pdb
+C:\Users\daniel.cardozo\Downloads\tutorail csharp\CSharpTutorial\004-Operators\Operators\obj\Debug\net8.0\Operators.genruntimeconfig.cache
+C:\Users\daniel.cardozo\Downloads\tutorail csharp\CSharpTutorial\004-Operators\Operators\obj\Debug\net8.0\ref\Operators.dll
